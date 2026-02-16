@@ -1,0 +1,77 @@
+magic
+tech scmos
+timestamp 1768415474
+<< metal1 >>
+rect -17 325 0 333
+rect 147 325 209 333
+rect -17 194 -9 325
+rect -3 284 0 291
+rect 147 290 172 296
+rect 46 280 70 281
+rect 53 273 70 280
+rect 118 213 126 243
+rect 163 217 172 290
+rect 201 251 209 325
+rect 163 210 189 217
+rect 325 216 332 222
+rect 165 199 252 207
+rect -17 186 20 194
+rect -17 163 -9 186
+rect 165 157 174 199
+rect -15 149 0 152
+rect 144 151 174 157
+rect -15 145 4 149
+rect -18 134 71 142
+rect -18 -3 -11 134
+rect 193 113 203 177
+rect 82 98 90 110
+rect 131 104 203 113
+rect 82 90 118 98
+rect 0 52 8 79
+rect 46 57 53 60
+rect 37 50 53 57
+rect 82 45 90 90
+rect 37 -3 44 6
+rect -18 -10 44 -3
+<< m2contact >>
+rect 46 273 53 280
+rect 118 205 126 213
+rect -17 155 -9 163
+rect 118 90 126 98
+rect 0 79 8 87
+rect 46 60 53 67
+<< metal2 >>
+rect -9 155 8 163
+rect 0 87 8 155
+rect 46 67 53 273
+rect 118 98 126 205
+use NAND2X1  NAND2X1_1
+timestamp 1768242184
+transform 1 0 6 0 1 243
+box -6 0 141 90
+use NAND2X1  NAND2X1_0
+timestamp 1768242184
+transform 1 0 6 0 1 104
+box -6 0 141 90
+use NAND2X1  NAND2X1_2
+timestamp 1768242184
+transform 1 0 185 0 1 169
+box -6 0 141 90
+use INVX1  INVX1_0
+timestamp 1768236170
+transform 0 -1 90 1 0 1
+box -1 0 56 90
+<< labels >>
+rlabel metal1 -10 148 -10 148 3 B
+port 3 e
+rlabel metal1 -2 287 -2 287 1 A
+port 2 n
+rlabel metal1 123 227 123 227 1 GND
+port 1 n
+rlabel metal1 330 219 330 219 7 Y
+port 4 w
+rlabel metal1 -13 211 -13 211 3 VDD
+port 0 e
+rlabel metal1 40 0 40 0 1 S
+port 5 n
+<< end >>

@@ -1,0 +1,158 @@
+magic
+tech scmos
+timestamp 1768580080
+<< polysilicon >>
+rect 259 63 265 69
+rect 487 63 493 69
+rect -9 52 -4 57
+rect 297 50 304 56
+rect 288 40 296 46
+rect 391 44 397 50
+rect 428 44 434 50
+rect -9 24 -4 30
+rect 379 0 387 8
+rect 438 0 445 8
+rect -18 -16 -12 -11
+rect 25 -16 31 -11
+<< metal1 >>
+rect 121 82 160 90
+rect 251 82 290 90
+rect 394 82 445 90
+rect -24 52 -9 57
+rect -4 52 23 57
+rect 123 54 147 57
+rect 118 52 147 54
+rect 118 49 125 52
+rect 259 49 265 63
+rect -24 42 23 47
+rect 132 42 144 47
+rect -24 -16 -18 -11
+rect -9 -78 -4 24
+rect -1 -68 6 42
+rect 132 21 137 42
+rect 375 44 391 50
+rect 65 0 80 8
+rect 114 0 157 8
+rect 252 0 314 8
+rect 300 -1 306 0
+rect 132 -11 137 -8
+rect 31 -13 137 -11
+rect 31 -16 274 -13
+rect 132 -18 274 -16
+rect 152 -34 191 -26
+rect 201 -34 205 -26
+rect 224 -34 236 -26
+rect -1 -75 16 -68
+rect 154 -69 180 -63
+rect 228 -70 238 -63
+rect 256 -78 262 -37
+rect 269 -68 274 -18
+rect 300 -34 306 -26
+rect 403 -33 410 82
+rect 493 63 506 69
+rect 485 49 506 53
+rect 469 47 506 49
+rect 465 44 506 47
+rect 435 -34 463 -26
+rect 269 -75 299 -68
+rect 436 -69 470 -64
+rect -9 -86 24 -78
+rect 256 -86 298 -78
+rect 153 -116 192 -108
+rect 226 -116 326 -108
+rect 435 -116 463 -108
+<< m2contact >>
+rect 259 63 265 69
+rect -9 52 -4 57
+rect 297 50 304 56
+rect -9 24 -4 30
+rect -18 -16 -12 -11
+rect 288 40 296 46
+rect 391 44 397 50
+rect 132 16 137 21
+rect 379 0 387 8
+rect 65 -8 73 0
+rect 132 -8 137 -3
+rect 25 -16 31 -11
+rect 256 -37 262 -31
+rect 238 -70 246 -63
+rect 487 63 493 69
+rect 428 44 434 50
+rect 438 0 445 8
+rect 499 -70 506 -63
+rect 50 -116 58 -108
+<< metal2 >>
+rect 265 63 487 69
+rect -9 30 -4 52
+rect 116 49 123 54
+rect 50 -8 65 0
+rect -12 -16 25 -11
+rect 50 -108 58 -8
+rect 118 -13 123 49
+rect 270 50 297 56
+rect 132 -3 137 16
+rect 118 -18 262 -13
+rect 256 -31 262 -18
+rect 270 -63 277 50
+rect 397 44 428 50
+rect 288 -13 296 40
+rect 387 0 438 8
+rect 288 -21 506 -13
+rect 246 -70 277 -63
+rect 499 -63 506 -21
+<< m123contact >>
+rect 236 -34 244 -26
+rect 319 -34 327 -26
+<< metal3 >>
+rect 318 -26 328 -25
+rect 244 -34 319 -26
+rect 327 -34 328 -26
+rect 318 -35 328 -34
+use XOR2X1  XOR2X1_0
+timestamp 1768442317
+transform 1 0 10 0 1 0
+box -10 0 118 90
+use XOR2X1  XOR2X1_1
+timestamp 1768442317
+transform 1 0 142 0 1 0
+box -10 0 118 90
+use NOR2X1  NOR2X1_0
+timestamp 1768415517
+transform 1 0 289 0 1 0
+box 0 0 107 90
+use INVX1  INVX1_2
+timestamp 1768236170
+transform 1 0 429 0 1 0
+box -1 0 56 90
+use NAND2X1  NAND2X1_0
+timestamp 1768242184
+transform 1 0 15 0 1 -116
+box -6 0 141 90
+use INVX1  INVX1_0
+timestamp 1768236170
+transform 1 0 172 0 1 -116
+box -1 0 56 90
+use NAND2X1  NAND2X1_1
+timestamp 1768242184
+transform 1 0 296 0 1 -116
+box -6 0 141 90
+use INVX1  INVX1_1
+timestamp 1768236170
+transform 1 0 450 0 1 -116
+box -1 0 56 90
+<< labels >>
+rlabel metal1 -16 52 -11 57 3 A
+port 2 e
+rlabel metal1 -16 42 -11 47 3 B
+port 3 e
+rlabel metal1 495 63 506 69 1 SUM
+port 5 n
+rlabel metal1 495 44 506 50 1 Cout
+port 6 n
+rlabel metal1 403 -7 410 2 1 VDD
+port 0 n
+rlabel m2contact 65 -8 73 -1 1 GND
+port 1 n
+rlabel metal1 -24 -16 -18 -11 3 Cin
+port 4 e
+<< end >>

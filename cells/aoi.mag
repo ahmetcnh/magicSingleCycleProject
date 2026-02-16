@@ -1,0 +1,112 @@
+magic
+tech scmos
+timestamp 1762983133
+<< nwell >>
+rect 116 168 196 172
+rect -8 84 196 168
+<< ntransistor >>
+rect 20 28 28 52
+rect 60 28 68 52
+rect 96 28 104 52
+rect 132 28 140 52
+<< ptransistor >>
+rect 20 96 28 120
+rect 60 96 68 120
+rect 96 96 104 120
+rect 132 96 140 120
+<< ndiffusion >>
+rect 0 40 20 52
+rect 12 28 20 40
+rect 28 28 60 52
+rect 68 44 96 52
+rect 68 32 72 44
+rect 84 32 96 44
+rect 68 28 96 32
+rect 104 28 132 52
+rect 140 28 184 52
+<< pdiffusion >>
+rect 12 108 20 120
+rect 0 96 20 108
+rect 28 96 60 120
+rect 68 96 96 120
+rect 104 112 132 120
+rect 104 100 112 112
+rect 124 100 132 112
+rect 104 96 132 100
+rect 140 116 184 120
+rect 140 104 168 116
+rect 180 104 184 116
+rect 140 96 184 104
+<< ndcontact >>
+rect 0 28 12 40
+rect 72 32 84 44
+<< pdcontact >>
+rect 0 108 12 120
+rect 112 100 124 112
+rect 168 104 180 116
+<< psubstratepcontact >>
+rect 40 0 52 12
+rect 96 0 108 12
+rect 132 0 144 12
+rect 168 0 180 12
+<< nsubstratencontact >>
+rect 0 136 12 148
+rect 36 136 48 148
+rect 68 136 80 148
+rect 96 136 108 148
+rect 128 136 140 148
+rect 168 136 180 148
+rect 0 0 12 12
+<< polysilicon >>
+rect 20 120 28 128
+rect 60 120 68 128
+rect 96 120 104 128
+rect 132 120 140 128
+rect 20 76 28 96
+rect 60 76 68 96
+rect 96 76 104 96
+rect 132 76 140 96
+rect 20 52 28 68
+rect 60 52 68 68
+rect 96 52 104 68
+rect 132 52 140 68
+rect 20 20 28 28
+rect 60 20 68 28
+rect 96 20 104 28
+rect 132 20 140 28
+<< polycontact >>
+rect 16 68 28 76
+rect 56 68 68 76
+rect 92 68 104 76
+rect 128 68 140 76
+<< metal1 >>
+rect 12 136 36 148
+rect 48 136 68 148
+rect 80 136 96 148
+rect 108 136 128 148
+rect 140 136 168 148
+rect 0 120 12 136
+rect 168 116 180 136
+rect 112 92 124 100
+rect 112 80 168 92
+rect 8 68 16 76
+rect 48 68 56 76
+rect 84 68 92 76
+rect 120 68 128 76
+rect 156 68 184 80
+rect 40 56 124 64
+rect 40 40 48 56
+rect 0 12 12 28
+rect 116 40 124 56
+rect 156 40 168 68
+rect 72 12 84 32
+rect 12 0 40 12
+rect 52 0 132 12
+rect 144 0 168 12
+<< labels >>
+rlabel metal1 52 72 52 72 1 B
+rlabel metal1 12 72 12 72 1 A
+rlabel metal1 88 72 88 72 1 C
+rlabel metal1 124 72 124 72 1 D
+rlabel metal1 176 72 176 72 1 Y
+<< end >>

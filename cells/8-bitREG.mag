@@ -1,0 +1,112 @@
+magic
+tech scmos
+timestamp 1768578608
+<< metal1 >>
+rect 94 2246 161 2253
+rect 94 1955 161 1962
+rect 94 1664 161 1671
+rect 94 1373 166 1380
+rect 94 1082 165 1089
+rect 94 791 161 798
+rect 94 500 161 507
+rect 94 208 161 215
+<< metal2 >>
+rect 108 2169 150 2176
+rect 108 1885 115 2169
+rect 1140 1909 1148 2063
+rect 1357 1991 1365 2143
+rect 108 1878 142 1885
+rect 108 1594 115 1878
+rect 1140 1618 1148 1770
+rect 1357 1700 1365 1853
+rect 108 1587 142 1594
+rect 108 1303 115 1587
+rect 1140 1327 1148 1480
+rect 1357 1408 1365 1561
+rect 108 1296 142 1303
+rect 108 1012 115 1296
+rect 1140 1036 1148 1189
+rect 1357 1118 1365 1271
+rect 108 1005 136 1012
+rect 108 721 115 1005
+rect 1140 745 1148 898
+rect 1357 827 1365 979
+rect 108 714 144 721
+rect 108 430 115 714
+rect 1140 454 1148 607
+rect 1357 536 1365 688
+rect 108 423 143 430
+rect 108 138 115 423
+rect 1140 162 1148 315
+rect 1357 243 1365 397
+rect 108 131 142 138
+use DFF  DFF_7
+timestamp 1768576586
+transform 1 0 178 0 1 2053
+box -52 -13 1216 237
+use DFF  DFF_6
+timestamp 1768576586
+transform 1 0 178 0 1 1762
+box -52 -13 1216 237
+use DFF  DFF_5
+timestamp 1768576586
+transform 1 0 178 0 1 1471
+box -52 -13 1216 237
+use DFF  DFF_4
+timestamp 1768576586
+transform 1 0 178 0 1 1180
+box -52 -13 1216 237
+use DFF  DFF_3
+timestamp 1768576586
+transform 1 0 178 0 1 889
+box -52 -13 1216 237
+use DFF  DFF_2
+timestamp 1768576586
+transform 1 0 178 0 1 598
+box -52 -13 1216 237
+use DFF  DFF_1
+timestamp 1768576586
+transform 1 0 178 0 1 307
+box -52 -13 1216 237
+use DFF  DFF_0
+timestamp 1768576586
+transform 1 0 178 0 1 15
+box -52 -13 1216 237
+<< labels >>
+rlabel metal1 94 208 102 215 3 I0
+port 2 e
+rlabel metal1 94 500 102 507 3 I1
+port 3 e
+rlabel metal1 94 791 102 798 3 I2
+port 4 e
+rlabel metal1 94 1082 102 1089 3 I3
+port 5 e
+rlabel metal1 94 1373 102 1380 3 I4
+port 6 e
+rlabel metal1 94 1664 102 1671 3 I5
+port 7 e
+rlabel metal1 94 1955 102 1962 3 I6
+port 8 e
+rlabel metal1 94 2246 102 2253 3 I7
+port 9 e
+rlabel space 1388 209 1394 215 7 Q0
+port 10 w
+rlabel space 1388 501 1394 507 7 Q1
+port 11 w
+rlabel space 1387 792 1394 798 7 Q2
+port 12 w
+rlabel space 1387 1083 1394 1089 7 Q3
+port 13 w
+rlabel space 1387 1374 1394 1380 7 Q4
+port 14 w
+rlabel space 1387 1665 1394 1671 7 Q5
+port 15 w
+rlabel space 1387 1956 1394 1962 7 Q6
+port 16 w
+rlabel space 1387 2247 1394 2253 7 Q7
+port 17 w
+rlabel space 1357 1139 1366 1164 1 VDD
+port 0 n
+rlabel space 1139 1137 1148 1162 1 GND
+port 1 n
+<< end >>

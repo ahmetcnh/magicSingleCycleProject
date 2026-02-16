@@ -1,0 +1,15 @@
+* SPICE3 file created from NAND2X1.ext - technology: scmos
+
+.option scale=0.01u
+
+.subckt NAND2X1 VDD GND A B Y
+M1000 Y A VDD VDD pfet w=156 l=96
++  ad=91728 pd=1488 as=123552 ps=2208
+M1001 Y B a_24_14# Gnd nfet w=156 l=96
++  ad=112320 pd=1752 as=91728 ps=1488
+M1002 VDD B Y VDD pfet w=156 l=96
++  ad=0 pd=0 as=0 ps=0
+M1003 a_24_14# A GND Gnd nfet w=156 l=96
++  ad=0 pd=0 as=82656 ps=2280
+C0 VDD Gnd 4.46fF
+.ends

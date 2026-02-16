@@ -1,0 +1,57 @@
+magic
+tech scmos
+timestamp 1768576586
+<< metal1 >>
+rect 457 229 679 237
+rect -17 193 7 200
+rect 538 194 666 200
+rect 1199 194 1216 200
+rect -17 116 -16 123
+rect -9 116 6 123
+rect 666 116 671 123
+rect -7 82 60 90
+rect -1 46 49 53
+rect 1203 47 1216 53
+rect 42 25 49 46
+rect -52 0 134 8
+rect 482 0 777 8
+<< m2contact >>
+rect -16 116 -9 123
+rect 659 116 666 123
+rect 60 82 68 90
+rect 122 82 130 90
+rect -43 46 -36 53
+rect 42 18 49 25
+<< metal2 >>
+rect -43 116 -16 123
+rect 608 116 659 123
+rect -43 53 -36 116
+rect 68 82 122 90
+rect 42 -6 49 18
+rect 608 -6 615 116
+rect 42 -13 615 -6
+use INVX1  INVX1_0
+timestamp 1768236170
+transform 1 0 -51 0 1 0
+box -1 0 56 90
+use DLatch  DLatch_0
+timestamp 1768575081
+transform 1 0 342 0 1 101
+box -342 -101 202 136
+use DLatch  DLatch_1
+timestamp 1768575081
+transform 1 0 1001 0 1 101
+box -342 -101 202 136
+<< labels >>
+rlabel metal1 1210 194 1216 200 7 Q
+port 4 w
+rlabel metal1 1210 47 1216 53 7 Qn
+rlabel metal1 583 5 583 5 1 GND
+port 1 n
+rlabel metal1 580 234 580 234 5 VDD
+port 0 s
+rlabel metal1 -17 193 -10 200 3 D
+port 3 e
+rlabel metal1 -17 116 -10 123 3 CLK
+port 2 e
+<< end >>

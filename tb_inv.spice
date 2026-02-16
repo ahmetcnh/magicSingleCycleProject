@@ -1,0 +1,31 @@
+* =========================
+* INVX1 Testbench
+* =========================
+.option scale=1
+
+.include "./spice/INVX1.spice"
+.include "./models/tsmc_cmos025"
+
+VDDsrc VDD 0 2.5
+RG0 GND  0 0.001
+RG1 Gnd  GND 0.001
+
+Vin A 0 PULSE(0 2.5 0 100ps 100ps 2ns 4ns)
+
+* IMPORTANT: port order matches .subckt INVX1 VDD A Y GND
+XU1 VDD A Y GND INVX1
+
+CL Y 0 5f
+
+.tran 10ps 10ns
+
+.measure tran tphl TRIG v(A) VAL=1.25 RISE=1 TARG v(Y) VAL=1.25 FALL=1
+.measure tran tplh TRIG v(A) VAL=1.25 FALL=1 TARG v(Y) VAL=1.25 RISE=1
+
+.control
+run
+plot v(A) v(Y)
+.endc
+
+.end
+

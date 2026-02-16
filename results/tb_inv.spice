@@ -1,0 +1,41 @@
+* Inverter Testbench
+.option scale=1
+
+* 1. Include your extracted Netlist
+.include inv_x1.spice
+
+* 2. Include the Model File
+.include tsmc025.m
+
+* 3. Power Supplies
+* CRITICAL FIX: Connected directly to 'VDD' and 'VSS' to match your layout labels.
+Vsupp VDD 0 DC 2.5
+Vgnd  VSS 0 0
+
+* 4. Input Signal (Pulse)
+* Pulse connected between Input A and VSS (Ground)
+* PULSE(V_low V_high delay rise fall width period)
+Vin A VSS PULSE(0 2.5 0 100ps 100ps 2ns 4ns)
+
+* 5. Simulation Command
+* Transient analysis: step 10ps, stop 10ns
+.tran 10ps 10ns
+
+* --- MEASUREMENT COMMANDS ---
+* Measure TPHL (Delay when output goes High to Low)
+* Trigger: Input A rises past 1.25V. Target: Output Y falls past 1.25V.
+.measure tran tphl TRIG v(A) VAL=1.25 RISE=1 TARG v(Y) VAL=1.25 FALL=1
+
+* Measure TPLH (Delay when output goes Low to High)
+* Trigger: Input A falls past 1.25V. Target: Output Y rises past 1.25V.
+.measure tran tplh TRIG v(A) VAL=1.25 FALL=1 TARG v(Y) VAL=1.25 RISE=1
+
+* Calculate the ratio (just for fun)
+.measure tran delay_diff param tphl-tplh
+
+* 6. Control Block to plot results
+.control
+run
+plot v(A) v(Y)
+.endc
+.end

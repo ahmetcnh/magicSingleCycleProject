@@ -1,0 +1,86 @@
+magic
+tech scmos
+timestamp 1768415474
+<< metal1 >>
+rect -18 294 -12 301
+rect 344 226 354 232
+rect -18 155 7 162
+rect 306 82 314 187
+rect 348 121 354 226
+rect 413 115 417 121
+rect 433 74 440 82
+rect 18 25 26 32
+rect 100 18 108 24
+rect 18 14 26 17
+rect 42 -2 49 7
+rect 351 2 396 13
+rect 351 -15 361 2
+rect 211 -24 361 -15
+rect 369 -23 396 -17
+rect 369 -24 389 -23
+rect -18 -64 -11 -57
+rect 136 -107 144 -101
+rect 144 -124 151 -117
+rect 369 -126 376 -24
+rect 344 -132 376 -126
+rect -18 -203 6 -196
+rect 55 -350 62 -347
+rect 55 -369 62 -358
+rect 440 -369 448 -168
+<< m2contact >>
+rect -12 294 -5 301
+rect 16 294 23 301
+rect 348 115 354 121
+rect 407 115 413 121
+rect 306 74 314 82
+rect 425 74 433 82
+rect 18 17 26 25
+rect 100 24 108 32
+rect 42 -9 49 -2
+rect 1 -25 9 -17
+rect -11 -64 -4 -57
+rect 15 -64 22 -57
+rect 151 -124 159 -116
+rect 55 -358 62 -351
+<< metal2 >>
+rect -5 294 16 301
+rect 354 115 407 121
+rect 314 74 425 82
+rect 108 24 159 32
+rect 18 -4 26 17
+rect 1 -12 26 -4
+rect 1 -17 9 -12
+rect -4 -64 15 -57
+rect 42 -351 49 -9
+rect 151 -116 159 24
+rect 42 -358 55 -351
+use MUX2x1  MUX2x1_0
+timestamp 1768415474
+transform 1 0 18 0 1 10
+box -18 -10 332 333
+use MUX2x1  MUX2x1_1
+timestamp 1768415474
+transform 1 0 18 0 1 -348
+box -18 -10 332 333
+use MUX2x1  MUX2x1_2
+timestamp 1768415474
+transform 1 0 404 0 1 -169
+box -18 -10 332 333
+<< labels >>
+rlabel metal1 18 25 26 32 1 VDD
+port 0 n
+rlabel metal1 306 82 314 187 1 GND
+port 1 n
+rlabel metal1 -18 294 -12 301 3 I0
+port 2 e
+rlabel metal1 -18 155 -12 162 3 I1
+port 3 e
+rlabel metal1 -18 -64 -12 -57 3 I2
+port 4 e
+rlabel metal1 -18 -203 -12 -196 3 I3
+port 5 e
+rlabel metal1 55 -369 62 -358 1 S0
+port 6 n
+rlabel metal1 440 -369 448 -358 1 S1
+port 7 n
+<< end >>

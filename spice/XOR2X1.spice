@@ -1,0 +1,31 @@
+* SPICE3 file created from XOR2X1.ext - technology: scmos
+
+.option scale=0.12u
+
+.subckt XOR2X1 VDD GND A B Y
+M1000 a_41_63# a_19_19# VDD VDD pfet w=8 l=3
++  ad=56 pd=30 as=184 ps=110
+M1001 a_19_19# A GND Gnd nfet w=8 l=4
++  ad=56 pd=30 as=400 ps=212
+M1002 GND a_74_16# a_70_19# Gnd nfet w=8 l=4
++  ad=0 pd=0 as=32 ps=24
+M1003 a_74_16# B GND Gnd nfet w=8 l=3
++  ad=48 pd=28 as=0 ps=0
+M1004 a_70_63# A Y VDD pfet w=8 l=3
++  ad=32 pd=24 as=96 ps=56
+M1005 Y A a_40_19# Gnd nfet w=8 l=2
++  ad=136 pd=66 as=32 ps=24
+M1006 a_19_19# A VDD VDD pfet w=8 l=4
++  ad=56 pd=30 as=0 ps=0
+M1007 VDD a_74_16# a_70_63# VDD pfet w=8 l=4
++  ad=0 pd=0 as=0 ps=0
+M1008 Y B a_41_63# VDD pfet w=8 l=3
++  ad=0 pd=0 as=0 ps=0
+M1009 a_74_16# B VDD VDD pfet w=8 l=3
++  ad=48 pd=28 as=0 ps=0
+M1010 a_40_19# B GND Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 a_70_19# a_19_19# Y Gnd nfet w=8 l=3
++  ad=0 pd=0 as=0 ps=0
+C0 VDD Gnd 3.15fF
+.ends

@@ -1,0 +1,24 @@
+magic
+tech scmos
+timestamp 1768776036
+<< ndcontact >>
+rect 0 0 8 7
+rect 36 0 44 7
+rect 75 0 83 7
+<< nsubstratencontact >>
+rect 1 83 9 90
+rect 36 83 44 90
+rect 76 83 84 90
+<< metal1 >>
+rect 9 83 36 90
+rect 44 83 76 90
+rect 84 83 101 90
+rect 8 0 36 7
+rect 44 0 75 7
+rect 83 0 101 7
+<< labels >>
+rlabel nsubstratencontact 40 86 40 86 5 VDD
+port 0 s
+rlabel ndcontact 40 3 40 3 1 GND
+port 1 n
+<< end >>

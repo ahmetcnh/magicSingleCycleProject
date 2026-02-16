@@ -1,0 +1,10 @@
+* SPICE3 file created from cells/INVX1.ext - technology: scmos
+
+.option scale=0.12u
+
+.subckt cells/INVX1 VDD GND A Y
+M1000 Y A VDD VDD pfet w=8 l=5
++  ad=176 pd=60 as=144 ps=52
+M1001 Y A GND Gnd nfet w=8 l=5
++  ad=176 pd=60 as=312 ps=142
+.ends

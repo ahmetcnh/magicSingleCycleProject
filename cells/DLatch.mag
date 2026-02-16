@@ -1,0 +1,86 @@
+magic
+tech scmos
+timestamp 1768575081
+<< metal1 >>
+rect -333 128 -215 136
+rect -188 128 -182 136
+rect -95 128 39 136
+rect 109 128 115 136
+rect -342 92 -329 99
+rect -282 94 -243 99
+rect -282 92 -229 94
+rect -93 93 8 99
+rect 147 93 202 99
+rect -252 87 -229 92
+rect -251 76 -230 83
+rect -23 76 8 84
+rect -336 46 -218 54
+rect -23 41 -15 76
+rect 161 24 169 93
+rect -342 15 -258 22
+rect -258 -53 -251 15
+rect -23 15 169 24
+rect -258 -60 -230 -53
+rect -95 -54 -50 -48
+rect -57 -63 -50 -54
+rect -23 -53 -14 15
+rect 161 -48 169 -4
+rect -23 -60 13 -53
+rect 137 -54 202 -48
+rect -227 -70 -222 -63
+rect -57 -71 9 -63
+rect 32 -101 38 -93
+<< m2contact >>
+rect -196 128 -188 136
+rect 115 128 123 136
+rect -329 92 -322 99
+rect -258 76 -251 83
+rect -122 46 -114 54
+rect 19 46 27 54
+rect -23 33 -15 41
+rect -258 15 -251 22
+rect -196 -19 -188 -11
+rect 161 -4 169 4
+rect 121 -19 129 -11
+rect -234 -70 -227 -63
+rect -116 -101 -108 -93
+rect 24 -101 32 -93
+<< metal2 >>
+rect 123 128 186 136
+rect -329 -63 -322 92
+rect -258 22 -251 76
+rect -196 -11 -188 128
+rect -114 46 19 54
+rect -329 -70 -234 -63
+rect -39 -93 -31 46
+rect -23 24 -15 33
+rect -23 16 169 24
+rect 37 15 57 16
+rect 161 4 169 16
+rect 178 -11 186 128
+rect 129 -19 186 -11
+rect -108 -101 24 -93
+use INVX1  INVX1_0
+timestamp 1768236170
+transform 1 0 -335 0 1 46
+box -1 0 56 90
+use NAND2X1  NAND2X1_3
+timestamp 1768242184
+transform 1 0 -231 0 1 46
+box -6 0 141 90
+use NAND2X1  NAND2X1_0
+timestamp 1768242184
+transform 1 0 6 0 1 46
+box -6 0 141 90
+use NAND2X1  NAND2X1_2
+timestamp 1768242184
+transform 1 0 -231 0 1 -101
+box -6 0 141 90
+use NAND2X1  NAND2X1_1
+timestamp 1768242184
+transform 1 0 6 0 1 -101
+box -6 0 141 90
+<< labels >>
+rlabel metal1 -342 92 -337 99 3 D
+rlabel metal1 -342 15 -336 22 3 E
+<< end >>
